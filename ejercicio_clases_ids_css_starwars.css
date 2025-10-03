@@ -1,0 +1,32 @@
+.fondoImperio{
+    background-color: red;
+}
+
+.fondoRebelde{
+    background-color: blue;
+}
+
+#darth {
+    font-size: 24px;
+}
+
+#luke {
+    font-style: italic; 
+}
+
+.soldado {
+    border: 2px dashed rgb(0, 120, 159); 
+    padding: 3px;
+}
+
+.soldadoEspacio{
+    letter-spacing: 3px;
+}
+
+.unidadesApoyo{
+    text-align: center;
+}
+
+.nave {
+  text-transform: uppercase;
+}
